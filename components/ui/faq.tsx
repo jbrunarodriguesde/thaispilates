@@ -1,0 +1,3 @@
+import {Plus} from 'lucide-react';
+import {faq} from '@/data/content';
+export function FAQ({items=faq,compact=false}:{items?:{question:string;answer:string}[];compact?:boolean}){return <section className={`section faq-section ${compact?'compact':''}`}><div className="container faq-layout"><div><span className="eyebrow">ANTES DO PRIMEIRO PASSO</span><h2>Podemos ajudar?</h2><p>Algumas respostas para você<br className="desktop-only"/> começar com tranquilidade.</p></div><div className="faq-list">{items.map((f,i)=><details key={f.question} name="frequent-questions"><summary>{f.question}<Plus size={19} aria-hidden="true"/></summary><div id={`faq-answer-${i}`}><p>{f.answer}</p></div></details>)}</div></div></section>}

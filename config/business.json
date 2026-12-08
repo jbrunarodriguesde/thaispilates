@@ -1,0 +1,48 @@
+{
+  "name": "Thaís Pereira",
+  "fullName": "Thaís Pereira | Fisioterapia e Pilates",
+  "tagline": "Fisioterapia e Pilates",
+  "location": "Antunes, Igaratinga — Minas Gerais",
+  "shortLocation": "Antunes · Minas Gerais",
+  "instagram": "https://www.instagram.com/thaispfisio/",
+  "instagramHandle": "@thaispfisio",
+  "phone": "5537991551561",
+  "phoneDisplay": "(37) 99155-1561",
+  "phoneConfirmed": true,
+  "servicesConfirmed": true,
+  "clinicalContentApproved": false,
+  "privacyApproved": false,
+  "identityApproved": false,
+  "address": "",
+  "addressConfirmed": false,
+  "hours": "",
+  "mapUrl": "",
+  "professional": {
+    "fullName": "",
+    "degree": "",
+    "registration": "",
+    "biography": "",
+    "experience": "",
+    "philosophy": "",
+    "courses": [],
+    "certifications": [],
+    "portrait": null
+  },
+  "heroImage": null,
+  "gallery": [],
+  "instagramPosts": [],
+  "testimonials": [],
+  "privacyContact": "",
+  "credits": {
+    "label": "",
+    "url": ""
+  },
+  "lastReview": "2026-12-06",
+  "confirmationSource": "Confirmação explícita de Bruna nesta conversa, 06/12/2026: telefone e quatro serviços.",
+  "serviceImages": {
+    "fisioterapia": null,
+    "pilates": null,
+    "ventosaterapia": null,
+    "podologia": null
+  }
+}

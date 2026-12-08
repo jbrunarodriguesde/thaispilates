@@ -1,0 +1,2 @@
+import Image from 'next/image';
+export function Photo({src,alt,className='',priority=false,caption=true,sizes='(max-width: 767px) 100vw, 50vw',authorized=false}:{src:string;alt:string;className?:string;priority?:boolean;caption?:boolean;sizes?:string;authorized?:boolean}){return <figure className={`photo ${className}`}><div className="photo-inner"><Image src={src} alt={alt} fill sizes={sizes} priority={priority}/></div>{caption&&!authorized&&<figcaption>Imagem ilustrativa · não representa o estabelecimento</figcaption>}</figure>}
